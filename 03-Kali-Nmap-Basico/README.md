@@ -19,7 +19,7 @@ Resultado
 
 Host activo detectado.
 
-Dirección analizada: 127.0.0.1.
+Dirección analizada: x.x.x.x.x
 
 No se encontraron puertos abiertos.
 
